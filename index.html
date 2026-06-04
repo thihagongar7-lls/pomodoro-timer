@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Floating Background -->
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+
+    <!-- Main Card -->
+    <div class="container">
+        <h1>Pomodoro Timer</h1>
+        <!-- Mode Button -->
+        <div class="modes">
+            <button class="mode" id="pomodoro"></button>
+            <button class="mode" id="shortBreak"></button>
+            <button class="mode" id="longBreak"></button>
+        </div>
+
+        <!-- Timer -->
+        <div class="timer">
+            <span id="minutes">25</span>
+            :
+            <span id="second">00</span>
+        </div>
+
+        <!-- Control button -->
+        <div class="buttons">
+            <button id="Start"></button>
+            <button id="Pause"></button>
+            <button id="Reset"></button>
+        </div>
+
+        <!-- Session -->
+         <p class="focus-text">
+            Time to focus!
+         </p>
+
+        <!-- Task Section -->
+         <div class="task-section">
+         <h2>Task ~</h2>
+         <div class="task-input">
+         <input type="text" id="taskInput" placeholder="Add a new task..." />
+         <button id="addTask">Add</button>
+         <ul id="taskList"></ul>
+</body>
+
+</html>
